@@ -12,7 +12,7 @@ For each lecture, pause often and reproduce the code yourself. Keep a notebook o
 
 ## Learning sequence
 
-### 1. Backpropagation with micrograd
+### 1. Backpropagation with micrograd — 2h 25m
 
 **Lecture:** [The spelled-out intro to neural networks and backpropagation: building micrograd](https://www.youtube.com/watch?v=VMj-3S1tku0)
 
@@ -27,7 +27,7 @@ Start with scalar computations and a tiny automatic-differentiation engine. Lear
 
 **Checkpoint:** Explain how a parameter's gradient reflects its effect on the final loss.
 
-### 2. Language modeling with makemore
+### 2. Language modeling with makemore — 1h 57m
 
 **Lecture:** [The spelled-out intro to language modeling: building makemore](https://www.youtube.com/watch?v=PaCmpag7D2o)
 
@@ -42,7 +42,7 @@ Build a character-level model that predicts the next character. This introduces 
 
 **Checkpoint:** Describe the difference between training on the next token and sampling one token at a time at inference.
 
-### 3. MLP language model
+### 3. MLP language model — 1h 15m
 
 **Lecture:** [Building makemore Part 2: MLP](https://www.youtube.com/watch?v=TCH_1BHY58I)
 
@@ -57,7 +57,7 @@ Replace the bigram table with an embedding-based multilayer perceptron. Use a fi
 
 **Checkpoint:** Explain why held-out data is needed when selecting a model or training setup.
 
-### 4. Activations, gradients, and BatchNorm
+### 4. Activations, gradients, and BatchNorm — 1h 55m
 
 **Lecture:** [Building makemore Part 3: Activations & Gradients, BatchNorm](https://www.youtube.com/watch?v=P6sfmUTpUmc)
 
@@ -72,7 +72,7 @@ Study the scale and distribution of activations and gradients through a multilay
 
 **Checkpoint:** Use a plot or statistic to support a claim about how a network is training.
 
-### 5. Manual backpropagation through an MLP
+### 5. Manual backpropagation through an MLP — 1h 55m
 
 **Lecture:** [Building makemore Part 4: Becoming a Backprop Ninja](https://www.youtube.com/watch?v=q8SA3rM6ckI)
 
@@ -86,7 +86,7 @@ Derive and implement gradients for the components of a tensor-based MLP without 
 
 **Checkpoint:** Trace a gradient from the loss back to an embedding or weight matrix.
 
-### 6. A deeper character model with WaveNet ideas
+### 6. A deeper character model with WaveNet ideas — 56m
 
 **Lecture:** [Building makemore Part 5: Building a WaveNet](https://www.youtube.com/watch?v=t3YJ5hKiMQ0)
 
@@ -101,7 +101,7 @@ Expand the MLP's receptive field and depth using a hierarchical arrangement of f
 
 **Checkpoint:** Explain how a model can use a longer context without flattening every input into one very large dense layer.
 
-### 7. Build GPT from scratch
+### 7. Build GPT from scratch — 1h 56m
 
 **Lecture:** [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY)
 
@@ -116,7 +116,7 @@ Move from fixed-context MLPs to a decoder-only Transformer. Study token and posi
 
 **Checkpoint:** Draw one Transformer block and explain how information moves through attention and the residual path.
 
-### 8. Build a GPT tokenizer
+### 8. Build a GPT tokenizer — 2h 13m
 
 **Lecture:** [Let's build the GPT Tokenizer](https://www.youtube.com/watch?v=zduSFxRajkE)
 
